@@ -1,6 +1,8 @@
 # Proyecto-psa wiki!
 
-![PSA Logo](https://drive.google.com/file/d/1qMgyodCiY-v3a8RjsWlObqMJ7ihZA1ha/view?usp=sharing)
+![Product Backlog](https://usercontent.one/wp/www.scrumbeginner.com/wp-content/uploads/2021/03/Product-backlog-to-sprint-backlog.png)
+
+**Product Backlog:**: https://github.com/matiaspakua/proyecto-psa/projects/1
 
 **Información general del producto ERP**: https://github.com/matiaspakua/proyecto-psa/wiki/PSA
 
