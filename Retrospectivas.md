@@ -1,4 +1,4 @@
-# Retrospectivas de PSA
+# Página de Retrospectivas generales del equipo de PSA
 
 ![Retrospective](https://www.mountaingoatsoftware.com/uploads/blog/2016-01-26-a-simple-way-to-run-a-sprint-retrospective-quote.png)
 
