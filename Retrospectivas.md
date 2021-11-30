@@ -10,8 +10,3 @@
 **2. Que cosas no nos gustaron o deberíamos dejar de hacer**
 
 **3. Que cosas podemos seguir haciendo tal como son**
-
-## Sprint 02
-
-
-## Sprint 03
